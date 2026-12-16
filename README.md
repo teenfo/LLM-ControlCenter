@@ -262,6 +262,9 @@ LCC_AIRGAP=1 docker compose up -d
 | [docs/demo-script.md](docs/demo-script.md) | **발표 시연 대본** — 전날 점검 · 15분 장면표 · 비상 계획 · 예상 질문. 짝 스크립트는 [examples/showcase/](examples/showcase/) |
 | [docs/release-checklist.md](docs/release-checklist.md) | **1차 배포 체크리스트** — 출하 전 · 설치 당일 · 첫 주 · 되돌리기 · 리허설 기록 |
 | [docs/reference/llm-platform-overview.md](docs/reference/llm-platform-overview.md) | 설계의 출발점이 된 레퍼런스 시스템 |
+| [docs/audit.md](docs/audit.md) | 구현 감사 (2026-08) — 결함 목록과 수정 우선순위 |
+| [docs/design-audit.md](docs/design-audit.md) | 설계 감사 (2026-08) — 설계 결함 · 상용 대비 격차 · 오케스트레이션 타당성 |
+| [docs/orchestration-plan.md](docs/orchestration-plan.md) | 오케스트레이션 구현 계획 — Phase 0/1/2 · 작업 ID · 수용 기준 |
 
 ---
 
